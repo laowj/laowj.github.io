@@ -29,7 +29,7 @@ nav_order: 1
   <li>
     <details class="research-paper">
       <summary>
-        <span>Precipitation Extremes, Rural Livelihoods, and Fertility in China, with Xiling Lei, <em>submitted</em>.</span>
+        <span>Precipitation Extremes, Rural Livelihoods, and Fertility in China, with Xiling Lei</span>
       </summary>
       <p><em>Abstract:</em> This study examines how extreme precipitation affects fertility in rural China. We estimate that an extremely dry or wet year lowers the number of women giving birth in the following year by approximately 3 per 1,000 rural registered-address women aged 20–49. This estimate remains negative across alternative definitions of fertility and precipitation exposure, regression specifications, and sample restrictions. The main mechanisms operate through lower agricultural income and greater labor migration, which respectively constrain resources for childbearing and disrupt household arrangements. We find no evidence of a health mechanism. Heterogeneity estimates provide no conclusive evidence that any measured geographic or economic characteristic attenuates the short-run fertility decline. Our findings therefore highlight fertility as an important margin of household adjustment to climate shocks and underscore the need to account for demographic responses when assessing the broader consequences of climate risk in rural economies.</p>
     </details>
