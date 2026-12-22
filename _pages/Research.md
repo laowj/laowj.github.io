@@ -13,7 +13,7 @@ nav_order: 1
   <li>
     <details class="research-paper">
       <summary>
-        <span>Beyond Compensation: Persistent Income Gains from Land Expropriation in Rural China, <em>submitted</em>.</span>
+        <span>Beyond Compensation: Persistent Income Gains from Land Expropriation in Rural China</span>
       </summary>
       <p><em>Abstract:</em> This paper evaluates the income effects of land expropriation on rural households in China. Drawing on the China Household Finance Survey (CHFS) and a staggered difference-in-differences (DID) framework, the analysis shows that households experience substantial income gains after land expropriation in both the short and long run. This result is driven by the sizable lump-sum compensation and especially subsequent adjustments in employment and asset allocation within the household, which support a persistent gain in income. I further find that the effects are more pronounced for households located closer to township centers, and expropriation does not lead to a decline in rural food production or subjective well-being. This paper provides new empirical evidence and mechanisms for understanding the economic implications of land expropriation in developing countries.</p>
     </details>
